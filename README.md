@@ -19,6 +19,8 @@ Depois ative o módulo no mundo e importe o mapa desejado pelo compêndio **Mapa
 ## Uso
 Clique num pin para ver o texto em um popup; duplo clique abre o diário.
 
+Para liberar os textos aos jogadores, ligue **Jogadores veem os textos dos mapas** nas configurações do módulo.
+
 ## Créditos
 Dados dos locais e mapa interativo: [artonMap](https://github.com/YuriAlessandro/artonMap), de Yuri Alessandro, do [Fichas de Nimb](https://fichasdenimb.com.br/).
 
@@ -28,5 +30,5 @@ Dados dos locais e mapa interativo: [artonMap](https://github.com/YuriAlessandro
     npm run build
 
 ## Nova versão
-    git tag v0.2.1
-    git push origin v0.2.1
+    git tag v0.3.1
+    git push origin v0.3.1

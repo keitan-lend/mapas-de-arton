@@ -1,0 +1,35 @@
+name: release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: YuriAlessandro/artonMap
+          path: artonMap
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install
+      - run: npm run build
+      - name: Preencher o manifesto
+        run: |
+          node -e '
+          const fs=require("fs"), m=JSON.parse(fs.readFileSync("module.json"));
+          const repo="https://github.com/"+process.env.GITHUB_REPOSITORY, tag=process.env.GITHUB_REF_NAME;
+          m.version=tag.slice(1); m.url=repo;
+          m.manifest=repo+"/releases/latest/download/module.json";
+          m.download=repo+"/releases/download/"+tag+"/module.zip";
+          fs.writeFileSync("module.json", JSON.stringify(m,null,2));'
+          zip -r module.zip module.json packs assets
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            module.json
+            module.zip

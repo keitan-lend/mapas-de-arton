@@ -1,0 +1,11 @@
+{
+  "name": "mapas-de-arton",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node gerar.mjs" },
+  "dependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3",
+    "acorn": "^8",
+    "sharp": "^0.33"
+  }
+}

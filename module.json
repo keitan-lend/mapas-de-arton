@@ -1,0 +1,11 @@
+{
+  "id": "mapas-de-arton",
+  "title": "Mapas de Arton",
+  "description": "Cenas de Arton, seus reinos e outros mapas, com pins e diários. Dados do projeto artonMap (Fichas de Nimb).",
+  "version": "0.1.0",
+  "compatibility": { "minimum": "14", "verified": "14" },
+  "authors": [{ "name": "Lucas Henrique Muniz" }],
+  "packs": [
+    { "name": "mapas", "label": "Mapas de Arton", "path": "packs/mapas", "type": "Adventure", "ownership": { "PLAYER": "NONE", "ASSISTANT": "OWNER" } }
+  ]
+}

@@ -27,7 +27,7 @@ jobs:
           m.manifest=repo+"/releases/latest/download/module.json";
           m.download=repo+"/releases/download/"+tag+"/module.zip";
           fs.writeFileSync("module.json", JSON.stringify(m,null,2));'
-          zip -r module.zip module.json packs assets
+          zip -r module.zip module.json packs assets scripts
       - uses: softprops/action-gh-release@v2
         with:
           files: |

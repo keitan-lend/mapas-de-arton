@@ -146,4 +146,4 @@ Encontrou algum problema, tem uma sugestão de melhoria ou gostaria de ver outra
 
 Abra uma [issue no GitHub](https://github.com/keitan-lend/mapas-de-arton/issues) e compartilhe sua ideia!
 
-**Boas explorações! Que os caminhos de Arton levem seu grupo a grandes aventuras.**
+**Boas explorações! Que os caminhos de Arton levem seu grupo a grandes aventuras.** 
